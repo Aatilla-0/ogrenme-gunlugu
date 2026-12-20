@@ -6,3 +6,4 @@ Yeni öğrendiğim konuları kısa notlar halinde tutuyorum.
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 20.12.2026 | srand | [notlar/not1.md](notlar/not1.md) |
