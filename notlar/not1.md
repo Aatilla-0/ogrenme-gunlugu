@@ -1,4 +1,4 @@
-# Buraya notun başlığını yazın.
+# srand Komutu
 
 ## Nerede karşılaştım?
 Bana verilen başka bir ödevi yaparken kullanmam istendi
