@@ -24,4 +24,4 @@ int main(){
 yazılınca her çalıştırıldığında 1 ile 100 arası rastgele sayı vericektir
 
 ## Kaynakça
-cppreference.com
+[cppreference.com](https:\\cppreference.com)
